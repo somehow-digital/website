@@ -6,7 +6,8 @@
       "nodejs_als"
     ],
     "name": "somehow-digital-website",
-    "preview_urls": false,
+    "preview_urls": true,
+    "previews": {},
     "routes": [
       {
         "custom_domain": true,
@@ -33,6 +34,7 @@
       "nodejs_als"
     ],
     "name": "somehow-digital-website",
+    "preview_urls": true,
     "routes": [
       {
         "custom_domain": true,
@@ -51,9 +53,9 @@
         "pattern": "www.somehow-digital.com"
       }
     ],
+    "workers_dev": false,
     "account_id": "5455564c18509e8c576d34d35cca8137",
-    "preview_urls": false,
-    "workers_dev": false
+    "previews": {}
   },
-  "text": "{\n  \"compatibility_date\": \"2026-10-19\",\n  \"compatibility_flags\": [\n    \"nodejs_als\"\n  ],\n  \"name\": \"somehow-digital-website\",\n  \"routes\": [\n    {\n      \"custom_domain\": true,\n      \"pattern\": \"somehow.digital\"\n    },\n    {\n      \"custom_domain\": true,\n      \"pattern\": \"www.somehow.digital\"\n    },\n    {\n      \"custom_domain\": true,\n      \"pattern\": \"somehow-digital.com\"\n    },\n    {\n      \"custom_domain\": true,\n      \"pattern\": \"www.somehow-digital.com\"\n    }\n  ],\n  \"account_id\": \"5455564c18509e8c576d34d35cca8137\",\n  \"preview_urls\": false,\n  \"workers_dev\": false\n}\n"
+  "text": "{\n  \"compatibility_date\": \"2026-10-19\",\n  \"compatibility_flags\": [\n    \"nodejs_als\"\n  ],\n  \"name\": \"somehow-digital-website\",\n  \"preview_urls\": true,\n  \"routes\": [\n    {\n      \"custom_domain\": true,\n      \"pattern\": \"somehow.digital\"\n    },\n    {\n      \"custom_domain\": true,\n      \"pattern\": \"www.somehow.digital\"\n    },\n    {\n      \"custom_domain\": true,\n      \"pattern\": \"somehow-digital.com\"\n    },\n    {\n      \"custom_domain\": true,\n      \"pattern\": \"www.somehow-digital.com\"\n    }\n  ],\n  \"workers_dev\": false,\n  \"account_id\": \"5455564c18509e8c576d34d35cca8137\",\n  \"previews\": {}\n}\n"
 }

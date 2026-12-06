@@ -5,7 +5,8 @@ export default defineConfig({
 		compatibility_date: '2026-10-19',
 		compatibility_flags: ['nodejs_als'],
 		name: 'somehow-digital-website',
-		preview_urls: false,
+		preview_urls: true,
+		previews: {},
 		routes: [
 			{ custom_domain: true, pattern: 'somehow.digital' },
 			{ custom_domain: true, pattern: 'www.somehow.digital' },
