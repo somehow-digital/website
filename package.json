@@ -24,7 +24,6 @@
 		"fix:knip": "knip --fix --no-progress"
 	},
 	"dependencies": {
-		"@astrojs/cloudflare": "^14.4.2",
 		"@astrojs/sitemap": "^3.2.1",
 		"@fontsource-variable/gabarito": "^6.0.0",
 		"astro": "^7.4.0",

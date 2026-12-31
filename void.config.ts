@@ -18,6 +18,6 @@ export default defineConfig({
 	inference: {
 		appType: 'static',
 		build: 'pnpm build',
-		outputDir: 'dist/client',
+		outputDir: 'dist',
 	},
 });
